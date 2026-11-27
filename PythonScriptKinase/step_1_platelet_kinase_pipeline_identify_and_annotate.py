@@ -8,7 +8,7 @@ import pandas as pd         #loads the pandas library, enable the code to work w
                                                         # 2. projects and file paths - defines where the input files like the two datasets and the output file for potential candidate kinases are located
 PROJECT_DIR = Path(__file__).resolve().parents[1]       # Project directory is the main folder, path file is the current script, parents[1] means it goes up one level to the main project folder, so it can access the data and output folders
 DATA_DIR = PROJECT_DIR / "Data"                         # Data directory is a subfolder of the project directory, its just identifying paths so it knows where to pull things from, the / is used to define a subfolder within the main project folder, in this case the data folder
-OUTPUT_DIR = PROJECT_DIR / "Outputs"                    # Output directory is a subfolder of the project directory, identifying things so it knows where to deposit the results 
+OUTPUT_DIR = PROJECT_DIR / "Outputs" / "Identification" # Keep identification results together in their own output folder.
 PLATELET_FILE = DATA_DIR / "All Proteins Confidently Identified In The Platelet Proteome.xls"       # Platelet file path, locating the excel file with the platelet proteome data, the script will read this file to get the protein accessions
 KINASE_FILE = DATA_DIR / "KinaseDB.csv"                                                             # Kinase file path, locating the csv file with the kinase database, the script will read this file to get the kinase accessions
 OUTPUT_FILE = OUTPUT_DIR / "platelet_kinase_matches.csv"                                            # Output file path, where the results of the comparison will be saved as a csv file
@@ -59,7 +59,7 @@ def require_columns(data: pd.DataFrame, required: list[str], source_name: str) -
         )
 
                                                                                 # 8. main function to orchestrate the comparison of platelet protein accessions with KinaseDB entries
-def main() -> None:                                                             # def to define the main function, which serves as the entry point for the script. It does not return any value (None).
+def main(output_file: Path = OUTPUT_FILE) -> Path:                              # The optional path lets the automatic pipeline save to its own file.
     for file_path in (PLATELET_FILE, KINASE_FILE):                              # for loop to chceck each input path for the two files, PLATELET_FILE and KINASE_FILE, to ensure they exist before proceeding with the comparison. The loop iterates over each file path in the tuple (PLATELET_FILE, KINASE_FILE). ???
         if not file_path.is_file():                                             # means if it is not a file 
             raise FileNotFoundError(f"Could not find the input file: {file_path}")  # if the file does not exist, raise a FileNotFoundError with a descriptive message indicating which input file could not be found. This prevents the script from proceeding with missing input files and provides clear feedback to the user.
@@ -141,8 +141,14 @@ def main() -> None:                                                             
     matches = matches.rename(columns={"_accession": "UniProt accession"})           # renames the internal helper column to a better name for the file
     matches = matches.sort_values("UniProt accession").reset_index(drop=True)       # orders the matched results by accession with .sort_values, .reset_index(drop=True), drop=True means dont keep old index as a column
                                                                 # 9. Saving the results
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)               # Saving the results, making sure folder exists, .mkdir is used to create folders in the correct location given by the path, Parents=True allows for python to make missing folder if needed, exist_ok=True error avoided if there is a folder
-    matches.to_csv(OUTPUT_FILE, index=False)                    # output file details which folder to save it in, index=False stops pandas row numbers from being written into the file as a column
+    output_file.parent.mkdir(parents=True, exist_ok=True)       # Create the chosen output folder, including a run-specific folder when supplied.
+    try:
+        matches.to_csv(output_file, index=False)                # index=False prevents pandas adding an extra row-number column.
+    except PermissionError as error:
+        raise PermissionError(
+            f"Cannot write the identification results to {output_file}. "
+            "Close this CSV in Excel or any other application, then rerun the pipeline."
+        ) from error
                                                                                 # 10. Printing
     unique_platelet_ids = int(platelet_with_ids["_accession"].nunique())        # .nunique() counts distinct values
     unique_kinase_ids = int(kinase_with_ids["_accession"].nunique())            # these two lines print how many unique non blank accessions were available
@@ -166,11 +172,12 @@ def main() -> None:                                                             
         )
     print(f"Unique platelet accessions matched: {len(matches):,}")
     print(f"Unique platelet accessions without a match: {unique_platelet_ids - len(matches):,}")        # subtracts the num of matched accessions from total num of unique accessions to find unique platelet accessions without a match
-    print(f"Results saved to: {OUTPUT_FILE}")
+    print(f"Results saved to: {output_file}")
     print(
         "A match means the accession occurs in both files; it does not show "
         "that the kinase is active or that an interaction is occurring."
     )
+    return output_file
 
                                                     # 10. Starting the script
 if __name__ == "__main__":                          # for if functions within the file needed to be imported, it wont run the whole file just the requested function

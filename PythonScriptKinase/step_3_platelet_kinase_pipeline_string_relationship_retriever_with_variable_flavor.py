@@ -164,5 +164,12 @@ def retrieve_string_network(
     if network.empty:
         raise StringNetworkError("STRING returned valid TSV data but no interactions.")
 
+    # Typed responses can include each undirected interaction in both orientations.
+    if flavour == "typed":
+        pair_keys = network[["stringId_A", "stringId_B"]].apply(
+            lambda pair: tuple(sorted(pair)), axis=1
+        )
+        network = network.loc[~pair_keys.duplicated()].reset_index(drop=True)
+
     # Return the complete DataFrame, including combined and any evidence scores.
     return network

@@ -1,0 +1,7311 @@
+{
+  "entryType": "UniProtKB reviewed (Swiss-Prot)",
+  "primaryAccession": "Q04771",
+  "uniProtkbId": "ACVR1_HUMAN",
+  "entryAudit": {
+    "firstPublicDate": "1994-02-01",
+    "lastAnnotationUpdateDate": "2026-11-04",
+    "lastSequenceUpdateDate": "1994-02-01",
+    "entryVersion": 234,
+    "sequenceVersion": 1
+  },
+  "annotationScore": 5.0,
+  "organism": {
+    "scientificName": "Homo sapiens",
+    "commonName": "Human",
+    "taxonId": 9606,
+    "lineage": [
+      "Eukaryota",
+      "Metazoa",
+      "Chordata",
+      "Craniata",
+      "Vertebrata",
+      "Euteleostomi",
+      "Mammalia",
+      "Eutheria",
+      "Euarchontoglires",
+      "Primates",
+      "Haplorrhini",
+      "Catarrhini",
+      "Hominidae",
+      "Homo"
+    ]
+  },
+  "proteinExistence": "1: Evidence at protein level",
+  "proteinDescription": {
+    "recommendedName": {
+      "fullName": {
+        "value": "Activin receptor type-1"
+      },
+      "ecNumbers": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9748228"
+            }
+          ],
+          "value": "2.7.11.30"
+        }
+      ]
+    },
+    "alternativeNames": [
+      {
+        "fullName": {
+          "value": "Activin receptor type I"
+        },
+        "shortNames": [
+          {
+            "value": "ACTR-I"
+          }
+        ]
+      },
+      {
+        "fullName": {
+          "value": "Activin receptor-like kinase 2"
+        },
+        "shortNames": [
+          {
+            "value": "ALK-2"
+          }
+        ]
+      },
+      {
+        "fullName": {
+          "value": "Serine/threonine-protein kinase receptor R1"
+        },
+        "shortNames": [
+          {
+            "value": "SKR1"
+          }
+        ]
+      },
+      {
+        "fullName": {
+          "value": "TGF-B superfamily receptor type I"
+        },
+        "shortNames": [
+          {
+            "value": "TSR-I"
+          }
+        ]
+      }
+    ],
+    "flag": "Precursor"
+  },
+  "genes": [
+    {
+      "geneName": {
+        "value": "ACVR1"
+      },
+      "synonyms": [
+        {
+          "value": "ACVRLK2"
+        }
+      ]
+    }
+  ],
+  "comments": [
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250",
+              "source": "UniProtKB",
+              "id": "P15261"
+            },
+            {
+              "evidenceCode": "ECO:0000250",
+              "source": "UniProtKB",
+              "id": "P37172"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "17911401"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20628059"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22977237"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "25354296"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9748228"
+            }
+          ],
+          "value": "Bone morphogenetic protein (BMP) type I receptor that is involved in a wide variety of biological processes, including bone, heart, cartilage, nervous, and reproductive system development and regulation (PubMed:20628059, PubMed:22977237). As a type I receptor, forms heterotetrameric receptor complexes with the type II receptors AMHR2, ACVR2A or ACVR2B (PubMed:17911401). Upon binding of ligands such as BMP7 or GDF2/BMP9 to the heteromeric complexes, type II receptors transphosphorylate ACVR1 intracellular domain (PubMed:25354296). In turn, ACVR1 kinase domain is activated and subsequently phosphorylates SMAD1/5/8 proteins that transduce the signal (PubMed:9748228). In addition to its role in mediating BMP pathway-specific signaling, suppresses TGFbeta/activin pathway signaling by interfering with the binding of activin to its type II receptor (PubMed:17911401). Besides canonical SMAD signaling, can activate non-canonical pathways such as p38 mitogen-activated protein kinases/MAPKs (By similarity). May promote the expression of HAMP, potentially via its interaction with BMP6 (By similarity)"
+        }
+      ],
+      "commentType": "FUNCTION"
+    },
+    {
+      "commentType": "CATALYTIC ACTIVITY",
+      "reaction": {
+        "name": "L-threonyl-[receptor-protein] + ATP = O-phospho-L-threonyl-[receptor-protein] + ADP + H(+)",
+        "reactionCrossReferences": [
+          {
+            "database": "Rhea",
+            "id": "RHEA:44880"
+          },
+          {
+            "database": "Rhea",
+            "id": "RHEA-COMP:11024"
+          },
+          {
+            "database": "Rhea",
+            "id": "RHEA-COMP:11025"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:15378"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:30013"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:30616"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:61977"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:456216"
+          }
+        ],
+        "ecNumber": "2.7.11.30"
+      }
+    },
+    {
+      "commentType": "CATALYTIC ACTIVITY",
+      "reaction": {
+        "name": "L-seryl-[receptor-protein] + ATP = O-phospho-L-seryl-[receptor-protein] + ADP + H(+)",
+        "reactionCrossReferences": [
+          {
+            "database": "Rhea",
+            "id": "RHEA:18673"
+          },
+          {
+            "database": "Rhea",
+            "id": "RHEA-COMP:11022"
+          },
+          {
+            "database": "Rhea",
+            "id": "RHEA-COMP:11023"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:15378"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:29999"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:30616"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:83421"
+          },
+          {
+            "database": "ChEBI",
+            "id": "CHEBI:456216"
+          }
+        ],
+        "ecNumber": "2.7.11.30",
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000269",
+            "source": "PubMed",
+            "id": "9748228"
+          }
+        ]
+      }
+    },
+    {
+      "commentType": "COFACTOR",
+      "cofactors": [
+        {
+          "name": "Mg(2+)",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250"
+            }
+          ],
+          "cofactorCrossReference": {
+            "database": "ChEBI",
+            "id": "CHEBI:18420"
+          }
+        },
+        {
+          "name": "Mn(2+)",
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000250"
+            }
+          ],
+          "cofactorCrossReference": {
+            "database": "ChEBI",
+            "id": "CHEBI:29035"
+          }
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "17911401"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "18070108"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "20628059"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "21791611"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "22484487"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "31800957"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "8555189"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "9748228"
+            },
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "Reference",
+              "id": "Ref.14"
+            }
+          ],
+          "value": "Interacts with FKBP1A (PubMed:22484487, Ref.14). Interacts with FCHO1 (PubMed:22484487). Interacts with CLU (PubMed:8555189). Interacts with type II receptors AMHR2 and ACVR2A (PubMed:17911401). Interacts with BMP7 (PubMed:9748228). Interacts with GDF2/BMP9 (PubMed:20628059). Interacts with BMP6 (when glycosylated); the interaction may induce HAMP expression (PubMed:18070108, PubMed:31800957). Interacts with TSC22D1/TSC-22 (PubMed:21791611)"
+        }
+      ],
+      "commentType": "SUBUNIT"
+    },
+    {
+      "commentType": "INTERACTION",
+      "interactions": [
+        {
+          "interactantOne": {
+            "uniProtKBAccession": "Q04771",
+            "intActId": "EBI-1383616"
+          },
+          "interactantTwo": {
+            "uniProtKBAccession": "Q9UF33",
+            "geneName": "EPHA6",
+            "intActId": "EBI-3950019"
+          },
+          "numberOfExperiments": 2,
+          "organismDiffer": false
+        }
+      ]
+    },
+    {
+      "commentType": "SUBCELLULAR LOCATION",
+      "subcellularLocations": [
+        {
+          "location": {
+            "value": "Membrane",
+            "id": "SL-0162"
+          },
+          "topology": {
+            "value": "Single-pass type I membrane protein",
+            "id": "SL-9905"
+          }
+        }
+      ]
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000269",
+              "source": "PubMed",
+              "id": "8389764"
+            }
+          ],
+          "value": "Expressed in normal parenchymal cells, endothelial cells, fibroblasts and tumor-derived epithelial cells"
+        }
+      ],
+      "commentType": "TISSUE SPECIFICITY"
+    },
+    {
+      "commentType": "DISEASE",
+      "disease": {
+        "diseaseId": "Fibrodysplasia ossificans progressiva",
+        "diseaseAccession": "DI-00499",
+        "acronym": "FOP",
+        "description": "A rare autosomal dominant connective tissue disorder resulting in skeletal malformations and progressive extraskeletal ossification. Heterotopic ossification begins in childhood and can be induced by trauma or may occur without warning. Bone formation is episodic and progressive, leading to a debilitating ankylosis of all major joints of the axial and appendicular skeleton, rendering movement impossible.",
+        "diseaseCrossReference": {
+          "database": "MIM",
+          "id": "135100"
+        },
+        "evidences": [
+          {
+            "evidenceCode": "ECO:0000269",
+            "source": "PubMed",
+            "id": "16642017"
+          },
+          {
+            "evidenceCode": "ECO:0000269",
+            "source": "PubMed",
+            "id": "19085907"
+          },
+          {
+            "evidenceCode": "ECO:0000269",
+            "source": "PubMed",
+            "id": "19330033"
+          }
+        ]
+      },
+      "note": {
+        "texts": [
+          {
+            "value": "The disease is caused by variants affecting the gene represented in this entry"
+          }
+        ]
+      }
+    },
+    {
+      "texts": [
+        {
+          "evidences": [
+            {
+              "evidenceCode": "ECO:0000305"
+            }
+          ],
+          "value": "Belongs to the protein kinase superfamily. TKL Ser/Thr protein kinase family. TGFB receptor subfamily"
+        }
+      ],
+      "commentType": "SIMILARITY"
+    }
+  ],
+  "features": [
+    {
+      "type": "Signal",
+      "location": {
+        "start": {
+          "value": 1,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 20,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000250"
+        }
+      ]
+    },
+    {
+      "type": "Chain",
+      "location": {
+        "start": {
+          "value": 21,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 509,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Activin receptor type-1",
+      "featureId": "PRO_0000024394"
+    },
+    {
+      "type": "Topological domain",
+      "location": {
+        "start": {
+          "value": 21,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 123,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Extracellular",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ]
+    },
+    {
+      "type": "Transmembrane",
+      "location": {
+        "start": {
+          "value": 124,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 146,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Helical",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ]
+    },
+    {
+      "type": "Topological domain",
+      "location": {
+        "start": {
+          "value": 147,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 509,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Cytoplasmic",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ]
+    },
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 178,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 207,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "GS",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00585"
+        }
+      ]
+    },
+    {
+      "type": "Domain",
+      "location": {
+        "start": {
+          "value": 208,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 502,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Protein kinase",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00159"
+        }
+      ]
+    },
+    {
+      "type": "Active site",
+      "location": {
+        "start": {
+          "value": 336,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 336,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Proton acceptor",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00159"
+        },
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU10027"
+        }
+      ]
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 214,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 222,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:30616"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00159"
+        }
+      ],
+      "ligand": {
+        "name": "ATP",
+        "id": "ChEBI:CHEBI:30616"
+      }
+    },
+    {
+      "type": "Binding site",
+      "location": {
+        "start": {
+          "value": 235,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 235,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "featureCrossReferences": [
+        {
+          "database": "ChEBI",
+          "id": "CHEBI:30616"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255",
+          "source": "PROSITE-ProRule",
+          "id": "PRU00159"
+        }
+      ],
+      "ligand": {
+        "name": "ATP",
+        "id": "ChEBI:CHEBI:30616"
+      }
+    },
+    {
+      "type": "Modified residue",
+      "location": {
+        "start": {
+          "value": 501,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 501,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Phosphoserine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PubMed",
+          "id": "19369195"
+        }
+      ]
+    },
+    {
+      "type": "Glycosylation",
+      "location": {
+        "start": {
+          "value": 102,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 102,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "N-linked (GlcNAc...) asparagine",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000255"
+        }
+      ],
+      "featureId": ""
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 15,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 15,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in dbSNP:rs13406336",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs13406336"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "17344846"
+        }
+      ],
+      "featureId": "VAR_041392",
+      "alternativeSequence": {
+        "originalSequence": "A",
+        "alternativeSequences": [
+          "G"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 41,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 41,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in dbSNP:rs55957214",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs55957214"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "17344846"
+        }
+      ],
+      "featureId": "VAR_041393",
+      "alternativeSequence": {
+        "originalSequence": "S",
+        "alternativeSequences": [
+          "F"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 47,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 47,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in dbSNP:rs34056189",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs34056189"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "17344846"
+        }
+      ],
+      "featureId": "VAR_041394",
+      "alternativeSequence": {
+        "originalSequence": "H",
+        "alternativeSequences": [
+          "Q"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 115,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 115,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in a melanoma sample; somatic mutation",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "17344846"
+        }
+      ],
+      "featureId": "VAR_041395",
+      "alternativeSequence": {
+        "originalSequence": "P",
+        "alternativeSequences": [
+          "S"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 197,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 198,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; variant phenotype",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_058418",
+      "alternativeSequence": {
+        "originalSequence": "PF",
+        "alternativeSequences": [
+          "L"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 202,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 202,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; with some atypical features; dbSNP:rs387906591",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs387906591"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19330033"
+        }
+      ],
+      "featureId": "VAR_058419",
+      "alternativeSequence": {
+        "originalSequence": "R",
+        "alternativeSequences": [
+          "I"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 206,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 206,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; dbSNP:rs121912678",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs121912678"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "16642017"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_028444",
+      "alternativeSequence": {
+        "originalSequence": "R",
+        "alternativeSequences": [
+          "H"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 207,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 207,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; with some atypical features",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_058420",
+      "alternativeSequence": {
+        "originalSequence": "Q",
+        "alternativeSequences": [
+          "E"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 328,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 328,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; variant phenotype; dbSNP:rs387906589",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs387906589"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        },
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19330033"
+        }
+      ],
+      "featureId": "VAR_058421",
+      "alternativeSequence": {
+        "originalSequence": "G",
+        "alternativeSequences": [
+          "E"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 328,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 328,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; variant phenotype; dbSNP:rs387906588",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs387906588"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_058422",
+      "alternativeSequence": {
+        "originalSequence": "G",
+        "alternativeSequences": [
+          "R"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 328,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 328,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; variant phenotype; dbSNP:rs387906588",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs387906588"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_058423",
+      "alternativeSequence": {
+        "originalSequence": "G",
+        "alternativeSequences": [
+          "W"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 356,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 356,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; variant phenotype; dbSNP:rs121912679",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs121912679"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_058424",
+      "alternativeSequence": {
+        "originalSequence": "G",
+        "alternativeSequences": [
+          "D"
+        ]
+      }
+    },
+    {
+      "type": "Natural variant",
+      "location": {
+        "start": {
+          "value": 375,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 375,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "in FOP; variant phenotype; dbSNP:rs387906590",
+      "featureCrossReferences": [
+        {
+          "database": "dbSNP",
+          "id": "rs387906590"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "19085907"
+        }
+      ],
+      "featureId": "VAR_058425",
+      "alternativeSequence": {
+        "originalSequence": "R",
+        "alternativeSequences": [
+          "P"
+        ]
+      }
+    },
+    {
+      "type": "Mutagenesis",
+      "location": {
+        "start": {
+          "value": 203,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 203,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Almost complete loss of alcaline phosphatase induction; in association with A-325.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25354296"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "T",
+        "alternativeSequences": [
+          "V"
+        ]
+      }
+    },
+    {
+      "type": "Mutagenesis",
+      "location": {
+        "start": {
+          "value": 207,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 207,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Strong induction of SMAD1 phosphorylation.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "9748228"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "Q",
+        "alternativeSequences": [
+          "D"
+        ]
+      }
+    },
+    {
+      "type": "Mutagenesis",
+      "location": {
+        "start": {
+          "value": 325,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 325,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "Almost complete loss of alcaline phosphatase induction; in association with V-203.",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000269",
+          "source": "PubMed",
+          "id": "25354296"
+        }
+      ],
+      "alternativeSequence": {
+        "originalSequence": "G",
+        "alternativeSequences": [
+          "A"
+        ]
+      }
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 33,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 36,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 42,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 44,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 46,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 60,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 63,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 71,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 75,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 77,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 89,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 94,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 97,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 102,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "7YRU"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 180,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 184,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6I1S"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 194,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 196,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6I1S"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 198,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 205,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6I1S"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 209,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 217,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 220,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 227,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 230,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 237,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 239,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 241,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 242,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 254,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 265,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 272,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 274,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 283,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 291,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 297,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 302,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 320,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 325,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 327,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "3MTF"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 331,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 333,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 339,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 341,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 342,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 344,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 350,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 352,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 359,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 361,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 363,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 366,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Beta strand",
+      "location": {
+        "start": {
+          "value": 367,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 369,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 375,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 378,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "8R7G"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 379,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 381,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 384,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 387,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 396,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 415,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Turn",
+      "location": {
+        "start": {
+          "value": 430,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 434,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 441,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 445,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 446,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 450,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 455,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 458,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "5S7J"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 459,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 463,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 465,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 475,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 482,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 484,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    },
+    {
+      "type": "Helix",
+      "location": {
+        "start": {
+          "value": 488,
+          "modifier": "EXACT"
+        },
+        "end": {
+          "value": 496,
+          "modifier": "EXACT"
+        }
+      },
+      "description": "",
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007829",
+          "source": "PDB",
+          "id": "6SRH"
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    {
+      "id": "KW-0002",
+      "category": "Technical term",
+      "name": "3D-structure"
+    },
+    {
+      "id": "KW-0067",
+      "category": "Ligand",
+      "name": "ATP-binding"
+    },
+    {
+      "id": "KW-0225",
+      "category": "Disease",
+      "name": "Disease variant"
+    },
+    {
+      "id": "KW-0325",
+      "category": "PTM",
+      "name": "Glycoprotein"
+    },
+    {
+      "id": "KW-0418",
+      "category": "Molecular function",
+      "name": "Kinase"
+    },
+    {
+      "id": "KW-0460",
+      "category": "Ligand",
+      "name": "Magnesium"
+    },
+    {
+      "id": "KW-0464",
+      "category": "Ligand",
+      "name": "Manganese"
+    },
+    {
+      "id": "KW-0472",
+      "category": "Cellular component",
+      "name": "Membrane"
+    },
+    {
+      "id": "KW-0479",
+      "category": "Ligand",
+      "name": "Metal-binding"
+    },
+    {
+      "id": "KW-0547",
+      "category": "Ligand",
+      "name": "Nucleotide-binding"
+    },
+    {
+      "id": "KW-0597",
+      "category": "PTM",
+      "name": "Phosphoprotein"
+    },
+    {
+      "id": "KW-1267",
+      "category": "Technical term",
+      "name": "Proteomics identification"
+    },
+    {
+      "id": "KW-0675",
+      "category": "Molecular function",
+      "name": "Receptor"
+    },
+    {
+      "id": "KW-1185",
+      "category": "Technical term",
+      "name": "Reference proteome"
+    },
+    {
+      "id": "KW-0723",
+      "category": "Molecular function",
+      "name": "Serine/threonine-protein kinase"
+    },
+    {
+      "id": "KW-0732",
+      "category": "Domain",
+      "name": "Signal"
+    },
+    {
+      "id": "KW-0808",
+      "category": "Molecular function",
+      "name": "Transferase"
+    },
+    {
+      "id": "KW-0812",
+      "category": "Domain",
+      "name": "Transmembrane"
+    },
+    {
+      "id": "KW-1133",
+      "category": "Domain",
+      "name": "Transmembrane helix"
+    }
+  ],
+  "references": [
+    {
+      "referenceNumber": 1,
+      "citation": {
+        "id": "8389764",
+        "citationType": "journal article",
+        "authors": [
+          "Matsuzaki K.",
+          "McKeehan W.L."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "8389764"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1016/s0021-9258(18)31447-9"
+          }
+        ],
+        "title": "A widely expressed transmembrane serine/threonine kinase that does not bind activin, inhibin, transforming growth factor beta, or bone morphogenic factor.",
+        "publicationDate": "1993",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "12719",
+        "lastPage": "12723",
+        "volume": "268"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]",
+        "TISSUE SPECIFICITY"
+      ]
+    },
+    {
+      "referenceNumber": 2,
+      "citation": {
+        "id": "8397373",
+        "citationType": "journal article",
+        "authors": [
+          "ten Dijke P.",
+          "Ichijo H.",
+          "Franzen P.",
+          "Schulz P.",
+          "Saras J.",
+          "Toyoshima H.",
+          "Heldin C.-H.",
+          "Miyazono K."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "8397373"
+          }
+        ],
+        "title": "Activin receptor-like kinases: a novel subclass of cell-surface receptors with predicted serine/threonine kinase activity.",
+        "publicationDate": "1993",
+        "journal": "Oncogene",
+        "firstPage": "2879",
+        "lastPage": "2887",
+        "volume": "8"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [MRNA]"
+      ],
+      "referenceComments": [
+        {
+          "value": "Placenta",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 3,
+      "citation": {
+        "id": "15489334",
+        "citationType": "journal article",
+        "authoringGroup": [
+          "The MGC Project Team"
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "15489334"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1101/gr.2596504"
+          }
+        ],
+        "title": "The status, quality, and expansion of the NIH full-length cDNA project: the Mammalian Gene Collection (MGC).",
+        "publicationDate": "2004",
+        "journal": "Genome Res.",
+        "firstPage": "2121",
+        "lastPage": "2127",
+        "volume": "14"
+      },
+      "referencePositions": [
+        "NUCLEOTIDE SEQUENCE [LARGE SCALE MRNA]"
+      ],
+      "referenceComments": [
+        {
+          "value": "Lung",
+          "type": "TISSUE"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 4,
+      "citation": {
+        "id": "8555189",
+        "citationType": "journal article",
+        "authors": [
+          "Reddy K.B.",
+          "Karode M.C.",
+          "Harmony A.K.",
+          "Howe P.H."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "8555189"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1021/bi951880a"
+          }
+        ],
+        "title": "Interaction of transforming growth factor beta receptors with apolipoprotein J/clusterin.",
+        "publicationDate": "1996",
+        "journal": "Biochemistry",
+        "firstPage": "309",
+        "lastPage": "314",
+        "volume": "35"
+      },
+      "referencePositions": [
+        "INTERACTION WITH CLU"
+      ]
+    },
+    {
+      "referenceNumber": 5,
+      "citation": {
+        "id": "9748228",
+        "citationType": "journal article",
+        "authors": [
+          "Macias-Silva M.",
+          "Hoodless P.A.",
+          "Tang S.J.",
+          "Buchwald M.",
+          "Wrana J.L."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "9748228"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1074/jbc.273.40.25628"
+          }
+        ],
+        "title": "Specific activation of Smad1 signaling pathways by the BMP7 type I receptor, ALK2.",
+        "publicationDate": "1998",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "25628",
+        "lastPage": "25636",
+        "volume": "273"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "CATALYTIC ACTIVITY",
+        "INTERACTION WITH BMP7",
+        "MUTAGENESIS OF GLN-207"
+      ]
+    },
+    {
+      "referenceNumber": 6,
+      "citation": {
+        "id": "17911401",
+        "citationType": "journal article",
+        "authors": [
+          "Renlund N.",
+          "O'Neill F.H.",
+          "Zhang L.",
+          "Sidis Y.",
+          "Teixeira J."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "17911401"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1677/joe-07-0281"
+          }
+        ],
+        "title": "Activin receptor-like kinase-2 inhibits activin signaling by blocking the binding of activin to its type II receptor.",
+        "publicationDate": "2007",
+        "journal": "J. Endocrinol.",
+        "firstPage": "95",
+        "lastPage": "103",
+        "volume": "195"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "INTERACTION WITH ACVR2A AND AMHR2"
+      ]
+    },
+    {
+      "referenceNumber": 7,
+      "citation": {
+        "id": "18070108",
+        "citationType": "journal article",
+        "authors": [
+          "Saremba S.",
+          "Nickel J.",
+          "Seher A.",
+          "Kotzsch A.",
+          "Sebald W.",
+          "Mueller T.D."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "18070108"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1111/j.1742-4658.2007.06187.x"
+          }
+        ],
+        "title": "Type I receptor binding of bone morphogenetic protein 6 is dependent on N-glycosylation of the ligand.",
+        "publicationDate": "2008",
+        "journal": "FEBS J.",
+        "firstPage": "172",
+        "lastPage": "183",
+        "volume": "275"
+      },
+      "referencePositions": [
+        "INTERACTION WITH BMP6"
+      ]
+    },
+    {
+      "referenceNumber": 8,
+      "citation": {
+        "id": "19369195",
+        "citationType": "journal article",
+        "authors": [
+          "Oppermann F.S.",
+          "Gnad F.",
+          "Olsen J.V.",
+          "Hornberger R.",
+          "Greff Z.",
+          "Keri G.",
+          "Mann M.",
+          "Daub H."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "19369195"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1074/mcp.m800588-mcp200"
+          }
+        ],
+        "title": "Large-scale proteomics analysis of the human kinome.",
+        "publicationDate": "2009",
+        "journal": "Mol. Cell. Proteomics",
+        "firstPage": "1751",
+        "lastPage": "1764",
+        "volume": "8"
+      },
+      "referencePositions": [
+        "PHOSPHORYLATION [LARGE SCALE ANALYSIS] AT SER-501",
+        "IDENTIFICATION BY MASS SPECTROMETRY [LARGE SCALE ANALYSIS]"
+      ]
+    },
+    {
+      "referenceNumber": 9,
+      "citation": {
+        "id": "20628059",
+        "citationType": "journal article",
+        "authors": [
+          "Luo J.",
+          "Tang M.",
+          "Huang J.",
+          "He B.C.",
+          "Gao J.L.",
+          "Chen L.",
+          "Zuo G.W.",
+          "Zhang W.",
+          "Luo Q.",
+          "Shi Q.",
+          "Zhang B.Q.",
+          "Bi Y.",
+          "Luo X.",
+          "Jiang W.",
+          "Su Y.",
+          "Shen J.",
+          "Kim S.H.",
+          "Huang E.",
+          "Gao Y.",
+          "Zhou J.Z.",
+          "Yang K.",
+          "Luu H.H.",
+          "Pan X.",
+          "Haydon R.C.",
+          "Deng Z.L.",
+          "He T.C."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "20628059"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1074/jbc.m110.130518"
+          }
+        ],
+        "title": "TGFbeta/BMP type I receptors ALK1 and ALK2 are essential for BMP9-induced osteogenic signaling in mesenchymal stem cells.",
+        "publicationDate": "2010",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "29588",
+        "lastPage": "29598",
+        "volume": "285"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "INTERACTION WITH GDF2/BMP9"
+      ]
+    },
+    {
+      "referenceNumber": 10,
+      "citation": {
+        "id": "21791611",
+        "citationType": "journal article",
+        "authors": [
+          "Yan X.",
+          "Zhang J.",
+          "Pan L.",
+          "Wang P.",
+          "Xue H.",
+          "Zhang L.",
+          "Gao X.",
+          "Zhao X.",
+          "Ning Y.",
+          "Chen Y.G."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "21791611"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1128/mcb.05448-11"
+          }
+        ],
+        "title": "TSC-22 promotes transforming growth factor beta-mediated cardiac myofibroblast differentiation by antagonizing Smad7 activity.",
+        "publicationDate": "2011",
+        "journal": "Mol. Cell. Biol.",
+        "firstPage": "3700",
+        "lastPage": "3709",
+        "volume": "31"
+      },
+      "referencePositions": [
+        "INTERACTION WITH TSC22D1"
+      ]
+    },
+    {
+      "referenceNumber": 11,
+      "citation": {
+        "id": "22484487",
+        "citationType": "journal article",
+        "authors": [
+          "Umasankar P.K.",
+          "Sanker S.",
+          "Thieman J.R.",
+          "Chakraborty S.",
+          "Wendland B.",
+          "Tsang M.",
+          "Traub L.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "22484487"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/ncb2473"
+          }
+        ],
+        "title": "Distinct and separable activities of the endocytic clathrin-coat components Fcho1/2 and AP-2 in developmental patterning.",
+        "publicationDate": "2012",
+        "journal": "Nat. Cell Biol.",
+        "firstPage": "488",
+        "lastPage": "501",
+        "volume": "14"
+      },
+      "referencePositions": [
+        "INTERACTION WITH FCHO1"
+      ]
+    },
+    {
+      "referenceNumber": 12,
+      "citation": {
+        "id": "25354296",
+        "citationType": "journal article",
+        "authors": [
+          "Fujimoto M.",
+          "Ohte S.",
+          "Osawa K.",
+          "Miyamoto A.",
+          "Tsukamoto S.",
+          "Mizuta T.",
+          "Kokabu S.",
+          "Suda N.",
+          "Katagiri T."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "25354296"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1210/me.2014-1301"
+          }
+        ],
+        "title": "Mutant activin-like kinase 2 in fibrodysplasia ossificans progressiva are activated via T203 by BMP type II receptors.",
+        "publicationDate": "2015",
+        "journal": "Mol. Endocrinol.",
+        "firstPage": "140",
+        "lastPage": "152",
+        "volume": "29"
+      },
+      "referencePositions": [
+        "FUNCTION",
+        "MUTAGENESIS OF THR-203 AND GLY-325"
+      ]
+    },
+    {
+      "referenceNumber": 13,
+      "citation": {
+        "id": "31800957",
+        "citationType": "journal article",
+        "authors": [
+          "Wang C.Y.",
+          "Xu Y.",
+          "Traeger L.",
+          "Dogan D.Y.",
+          "Xiao X.",
+          "Steinbicker A.U.",
+          "Babitt J.L."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "31800957"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1182/blood.2019002620"
+          }
+        ],
+        "title": "Erythroferrone lowers hepcidin by sequestering BMP2/6 heterodimer from binding to the BMP type I receptor ALK3.",
+        "publicationDate": "2020",
+        "journal": "Blood",
+        "firstPage": "453",
+        "lastPage": "456",
+        "volume": "135"
+      },
+      "referencePositions": [
+        "INTERACTION WITH BMP6"
+      ]
+    },
+    {
+      "referenceNumber": 14,
+      "citation": {
+        "id": "CI-9O75J62JINDJS",
+        "citationType": "submission",
+        "authoringGroup": [
+          "Structural genomics consortium (SGC)"
+        ],
+        "title": "Crystal structure of the kinase domain of type I activin receptor (ACVR1) in complex with FKBP12 and dorsomorphin.",
+        "publicationDate": "JUN-2009",
+        "submissionDatabase": "PDB data bank"
+      },
+      "referencePositions": [
+        "X-RAY CRYSTALLOGRAPHY IN COMPLEX WITH FKBP1A"
+      ]
+    },
+    {
+      "referenceNumber": 15,
+      "citation": {
+        "id": "22977237",
+        "citationType": "journal article",
+        "authors": [
+          "Chaikuad A.",
+          "Alfano I.",
+          "Kerr G.",
+          "Sanvitale C.E.",
+          "Boergermann J.H.",
+          "Triffitt J.T.",
+          "von Delft F.",
+          "Knapp S.",
+          "Knaus P.",
+          "Bullock A.N."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "22977237"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1074/jbc.m112.365932"
+          }
+        ],
+        "title": "Structure of the bone morphogenetic protein receptor ALK2 and implications for fibrodysplasia ossificans progressiva.",
+        "publicationDate": "2012",
+        "journal": "J. Biol. Chem.",
+        "firstPage": "36990",
+        "lastPage": "36998",
+        "volume": "287"
+      },
+      "referencePositions": [
+        "X-RAY CRYSTALLOGRAPHY",
+        "FUNCTION"
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0007744",
+          "source": "PDB",
+          "id": "3H9R"
+        }
+      ]
+    },
+    {
+      "referenceNumber": 16,
+      "citation": {
+        "id": "16642017",
+        "citationType": "journal article",
+        "authors": [
+          "Shore E.M.",
+          "Xu M.",
+          "Feldman G.J.",
+          "Fenstermacher D.A.",
+          "Brown M.A.",
+          "Kaplan F.S."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "16642017"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/ng1783"
+          }
+        ],
+        "title": "A recurrent mutation in the BMP type I receptor ACVR1 causes inherited and sporadic fibrodysplasia ossificans progressiva.",
+        "publicationDate": "2006",
+        "journal": "Nat. Genet.",
+        "firstPage": "525",
+        "lastPage": "527",
+        "volume": "38"
+      },
+      "referencePositions": [
+        "VARIANT FOP HIS-206"
+      ]
+    },
+    {
+      "referenceNumber": 17,
+      "citation": {
+        "id": "17344846",
+        "citationType": "journal article",
+        "authors": [
+          "Greenman C.",
+          "Stephens P.",
+          "Smith R.",
+          "Dalgliesh G.L.",
+          "Hunter C.",
+          "Bignell G.",
+          "Davies H.",
+          "Teague J.",
+          "Butler A.",
+          "Stevens C.",
+          "Edkins S.",
+          "O'Meara S.",
+          "Vastrik I.",
+          "Schmidt E.E.",
+          "Avis T.",
+          "Barthorpe S.",
+          "Bhamra G.",
+          "Buck G.",
+          "Choudhury B.",
+          "Clements J.",
+          "Cole J.",
+          "Dicks E.",
+          "Forbes S.",
+          "Gray K.",
+          "Halliday K.",
+          "Harrison R.",
+          "Hills K.",
+          "Hinton J.",
+          "Jenkinson A.",
+          "Jones D.",
+          "Menzies A.",
+          "Mironenko T.",
+          "Perry J.",
+          "Raine K.",
+          "Richardson D.",
+          "Shepherd R.",
+          "Small A.",
+          "Tofts C.",
+          "Varian J.",
+          "Webb T.",
+          "West S.",
+          "Widaa S.",
+          "Yates A.",
+          "Cahill D.P.",
+          "Louis D.N.",
+          "Goldstraw P.",
+          "Nicholson A.G.",
+          "Brasseur F.",
+          "Looijenga L.",
+          "Weber B.L.",
+          "Chiew Y.-E.",
+          "DeFazio A.",
+          "Greaves M.F.",
+          "Green A.R.",
+          "Campbell P.",
+          "Birney E.",
+          "Easton D.F.",
+          "Chenevix-Trench G.",
+          "Tan M.-H.",
+          "Khoo S.K.",
+          "Teh B.T.",
+          "Yuen S.T.",
+          "Leung S.Y.",
+          "Wooster R.",
+          "Futreal P.A.",
+          "Stratton M.R."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "17344846"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1038/nature05610"
+          }
+        ],
+        "title": "Patterns of somatic mutation in human cancer genomes.",
+        "publicationDate": "2007",
+        "journal": "Nature",
+        "firstPage": "153",
+        "lastPage": "158",
+        "volume": "446"
+      },
+      "referencePositions": [
+        "VARIANTS [LARGE SCALE ANALYSIS] GLY-15; PHE-41; GLN-47 AND SER-115"
+      ]
+    },
+    {
+      "referenceNumber": 18,
+      "citation": {
+        "id": "19085907",
+        "citationType": "journal article",
+        "authors": [
+          "Kaplan F.S.",
+          "Xu M.",
+          "Seemann P.",
+          "Connor J.M.",
+          "Glaser D.L.",
+          "Carroll L.",
+          "Delai P.",
+          "Fastnacht-Urban E.",
+          "Forman S.J.",
+          "Gillessen-Kaesbach G.",
+          "Hoover-Fong J.",
+          "Koester B.",
+          "Pauli R.M.",
+          "Reardon W.",
+          "Zaidi S.A.",
+          "Zasloff M.",
+          "Morhart R.",
+          "Mundlos S.",
+          "Groppe J.",
+          "Shore E.M."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "19085907"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1002/humu.20868"
+          }
+        ],
+        "title": "Classic and atypical fibrodysplasia ossificans progressiva (FOP) phenotypes are caused by mutations in the bone morphogenetic protein (BMP) type I receptor ACVR1.",
+        "publicationDate": "2009",
+        "journal": "Hum. Mutat.",
+        "firstPage": "379",
+        "lastPage": "390",
+        "volume": "30"
+      },
+      "referencePositions": [
+        "VARIANTS FOP 197-PRO-PHE-198 DELINS LEU; HIS-206; GLU-207; ARG-328; TRP-328; GLU-328; ASP-356 AND PRO-375"
+      ]
+    },
+    {
+      "referenceNumber": 19,
+      "citation": {
+        "id": "19330033",
+        "citationType": "journal article",
+        "authors": [
+          "Petrie K.A.",
+          "Lee W.H.",
+          "Bullock A.N.",
+          "Pointon J.J.",
+          "Smith R.",
+          "Russell R.G.",
+          "Brown M.A.",
+          "Wordsworth B.P.",
+          "Triffitt J.T."
+        ],
+        "citationCrossReferences": [
+          {
+            "database": "PubMed",
+            "id": "19330033"
+          },
+          {
+            "database": "DOI",
+            "id": "10.1371/journal.pone.0005005"
+          }
+        ],
+        "title": "Novel mutations in ACVR1 result in atypical features in two fibrodysplasia ossificans progressiva patients.",
+        "publicationDate": "2009",
+        "journal": "PLoS ONE",
+        "firstPage": "E5005",
+        "lastPage": "E5005",
+        "volume": "4"
+      },
+      "referencePositions": [
+        "VARIANTS FOP ILE-202 AND GLU-328"
+      ]
+    }
+  ],
+  "uniProtKBCrossReferences": [
+    {
+      "database": "EMBL",
+      "id": "L02911",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAA36614.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "Z22534",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "CAA80256.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "EMBL",
+      "id": "BC033867",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "AAH33867.1"
+        },
+        {
+          "key": "Status",
+          "value": "-"
+        },
+        {
+          "key": "MoleculeType",
+          "value": "mRNA"
+        }
+      ]
+    },
+    {
+      "database": "CCDS",
+      "id": "CCDS2206.1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PIR",
+      "id": "A45992",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "A45992"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001096.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001105.5"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001104537.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001111067.4"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001334592.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001347663.1"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001334593.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001347664.1"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001334594.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001347665.1"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001334595.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001347666.1"
+        }
+      ]
+    },
+    {
+      "database": "RefSeq",
+      "id": "NP_001334596.1",
+      "properties": [
+        {
+          "key": "NucleotideSequenceId",
+          "value": "NM_001347667.2"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "3H9R",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.35 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=172-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "3MTF",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.15 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "3OOM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.00 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "3Q4U",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.82 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4BGG",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.56 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4C02",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.17 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=172-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "4DYM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.42 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5OXG",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.13 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5OY6",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.56 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S75",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S76",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S77",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S78",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S79",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.50 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7A",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7B",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.32 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7C",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7D",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7E",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.32 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7F",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7G",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.78 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7H",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7I",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7J",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7K",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7L",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.36 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7M",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.32 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7N",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7O",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.43 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7P",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7Q",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.53 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7R",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.46 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7S",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7T",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7U",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.59 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7V",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7W",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.33 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7X",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7Y",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.37 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S7Z",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S80",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.67 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S81",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.43 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S82",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.71 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S83",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.33 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S84",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.35 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S85",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.33 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S86",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S87",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S88",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.31 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S89",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S8A",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S8B",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.64 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "5S9K",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.35 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6ACR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.01 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6EIX",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=172-509"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6GI6",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.98 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6GIN",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.20 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6GIP",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.17 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6I1S",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.52 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=172-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6JUX",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.75 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6SRH",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.25 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6SZM",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.42 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6T6D",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.56 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6T8N",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.77 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6TN8",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.63 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6UNQ",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.40 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6UNR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.20 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6UNS",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.30 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6Z36",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.37 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "6ZGC",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.67 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7A21",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.14 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7C3G",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.80 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7NNS",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.14 A"
+        },
+        {
+          "key": "Chains",
+          "value": "B=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "7YRU",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.60 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=21-123"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8C7W",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.26 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8C7Z",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.23 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8POD",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.59 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=172-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8R7G",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.09 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B/C/D=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "8UWR",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.04 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9D8E",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.72 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=172-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9D8F",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.86 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=193-509"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9D8Z",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.85 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A/B=178-509"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9L04",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "2.25 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=201-499"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9N4K",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "EM"
+        },
+        {
+          "key": "Resolution",
+          "value": "3.20 A"
+        },
+        {
+          "key": "Chains",
+          "value": "C/D=21-123"
+        }
+      ]
+    },
+    {
+      "database": "PDB",
+      "id": "9RDA",
+      "properties": [
+        {
+          "key": "Method",
+          "value": "X-ray"
+        },
+        {
+          "key": "Resolution",
+          "value": "1.75 A"
+        },
+        {
+          "key": "Chains",
+          "value": "A=172-498"
+        }
+      ]
+    },
+    {
+      "database": "AlphaFoldDB",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "EMDB",
+      "id": "EMD-48883",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MDposit",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SMR",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioGRID",
+      "id": "106605",
+      "properties": [
+        {
+          "key": "Interactions",
+          "value": "111"
+        }
+      ]
+    },
+    {
+      "database": "CORUM",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DIP",
+      "id": "DIP-212N",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "FunCoup",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Number of interactors",
+          "value": "993"
+        }
+      ]
+    },
+    {
+      "database": "IntAct",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Interactions",
+          "value": "75"
+        }
+      ]
+    },
+    {
+      "database": "NDEx",
+      "id": "IQUERY-CP-ACVR1",
+      "properties": [
+        {
+          "key": "Evidences",
+          "value": "5 NDEx IQuery Curated Pathways"
+        }
+      ]
+    },
+    {
+      "database": "STRING",
+      "id": "9606.ENSP00000405004",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BindingDB",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "ChEMBL",
+      "id": "CHEMBL5903",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB00171",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "ATP"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB08597",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Dorsomorphin"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB12010",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Fostamatinib"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB21463",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Itacnosertib"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB11763",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Momelotinib"
+        }
+      ]
+    },
+    {
+      "database": "DrugBank",
+      "id": "DB18152",
+      "properties": [
+        {
+          "key": "GenericName",
+          "value": "Zilurgisertib"
+        }
+      ]
+    },
+    {
+      "database": "DrugCentral",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GuidetoPHARMACOLOGY",
+      "id": "1785",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GlyCosmos",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "1 site, No reported glycans"
+        }
+      ]
+    },
+    {
+      "database": "GlyGen",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "glycosylation",
+          "value": "1 site, 1 N-linked glycan (1 site)"
+        }
+      ]
+    },
+    {
+      "database": "iPTMnet",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PhosphoSitePlus",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SwissPalm",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioMuta",
+      "id": "ACVR1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DMDM",
+      "id": "462447",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CPTAC",
+      "id": "CPTAC-2848",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CPTAC",
+      "id": "CPTAC-2849",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "jPOST",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MassIVE",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PaxDb",
+      "id": "9606-ENSP00000405004",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PeptideAtlas",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "ProteomicsDB",
+      "id": "58283",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Pumba",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "ABCD",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "antibodies",
+          "value": "1 sequenced antibody"
+        }
+      ]
+    },
+    {
+      "database": "Antibodypedia",
+      "id": "2371",
+      "properties": [
+        {
+          "key": "antibodies",
+          "value": "704 antibodies from 45 providers"
+        }
+      ]
+    },
+    {
+      "database": "DNASU",
+      "id": "90",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000263640.7",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000263640.3"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000409283.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000387273.2"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000410057.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000387127.2"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000424669.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000400767.2"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000434821.7",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000405004.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000539637.6",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000440091.2"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000672582.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000500605.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000673324.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000500109.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000682025.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000507086.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000682300.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000507102.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000683441.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000508189.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000683487.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000507113.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000683820.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000507727.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000684348.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000508136.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000684595.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000507730.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864651.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534710.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864652.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534711.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864653.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534712.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864654.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534713.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864655.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534714.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864656.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534715.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864657.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534716.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864659.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534718.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864660.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534719.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864661.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534720.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864662.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534721.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864663.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534722.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000864664.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000534723.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945751.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615810.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945753.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615812.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945754.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615813.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945755.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615814.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945756.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615815.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945758.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615817.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945759.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615818.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "Ensembl",
+      "id": "ENST00000945761.1",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000615820.1"
+        },
+        {
+          "key": "GeneId",
+          "value": "ENSG00000115170.17"
+        }
+      ]
+    },
+    {
+      "database": "GeneID",
+      "id": "90",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "KEGG",
+      "id": "hsa:90",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MANE-Select",
+      "id": "ENST00000434821.7",
+      "properties": [
+        {
+          "key": "ProteinId",
+          "value": "ENSP00000405004.1"
+        },
+        {
+          "key": "RefSeqNucleotideId",
+          "value": "NM_001111067.4"
+        },
+        {
+          "key": "RefSeqProteinId",
+          "value": "NP_001104537.1"
+        }
+      ]
+    },
+    {
+      "database": "UCSC",
+      "id": "uc002tzm.4",
+      "properties": [
+        {
+          "key": "OrganismName",
+          "value": "human"
+        }
+      ]
+    },
+    {
+      "database": "AGR",
+      "id": "HGNC:171",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CIViC",
+      "id": "90",
+      "properties": [
+        {
+          "key": "Number of evidences",
+          "value": "1 clinical assertion and 16 evidence items across 8 molecular profiles"
+        }
+      ]
+    },
+    {
+      "database": "ClinPGx",
+      "id": "PA24492",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "CTD",
+      "id": "90",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "DisGeNET",
+      "id": "90",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneCards",
+      "id": "ACVR1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneReviews",
+      "id": "ACVR1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HGNC",
+      "id": "HGNC:171",
+      "properties": [
+        {
+          "key": "GeneName",
+          "value": "ACVR1"
+        }
+      ]
+    },
+    {
+      "database": "HPA",
+      "id": "ENSG00000115170",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "Low tissue specificity"
+        }
+      ]
+    },
+    {
+      "database": "MalaCards",
+      "id": "ACVR1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "MIM",
+      "id": "102576",
+      "properties": [
+        {
+          "key": "Type",
+          "value": "gene"
+        }
+      ]
+    },
+    {
+      "database": "MIM",
+      "id": "135100",
+      "properties": [
+        {
+          "key": "Type",
+          "value": "phenotype"
+        }
+      ]
+    },
+    {
+      "database": "OpenTargets",
+      "id": "ENSG00000115170",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Orphanet",
+      "id": "337",
+      "properties": [
+        {
+          "key": "Disease",
+          "value": "Fibrodysplasia ossificans progressiva"
+        }
+      ]
+    },
+    {
+      "database": "VEuPathDB",
+      "id": "HostDB:ENSG00000115170",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "eggNOG",
+      "id": "KOG2052",
+      "properties": [
+        {
+          "key": "ToxonomicScope",
+          "value": "Eukaryota"
+        }
+      ]
+    },
+    {
+      "database": "GeneTree",
+      "id": "ENSGT00940000160160",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "HOGENOM",
+      "id": "CLU_000288_8_5_1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "InParanoid",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OMA",
+      "id": "ACDKVTT",
+      "properties": [
+        {
+          "key": "Fingerprint",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "OrthoDB",
+      "id": "69842at2759",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "PAN-GO",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Number of GO annotations",
+          "value": "10 GO annotations based on evolutionary models"
+        }
+      ]
+    },
+    {
+      "database": "PhylomeDB",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BRENDA",
+      "id": "2.7.10.2",
+      "properties": [
+        {
+          "key": "OrganismId",
+          "value": "2681"
+        }
+      ]
+    },
+    {
+      "database": "PathwayCommons",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SignaLink",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "SIGNOR",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Agora",
+      "id": "ENSG00000115170",
+      "properties": [
+        {
+          "key": "NominatedTarget",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "BioGRID-ORCS",
+      "id": "90",
+      "properties": [
+        {
+          "key": "hits",
+          "value": "18 hits in 1201 CRISPR screens"
+        }
+      ]
+    },
+    {
+      "database": "ChiTaRS",
+      "id": "ACVR1",
+      "properties": [
+        {
+          "key": "OrganismName",
+          "value": "human"
+        }
+      ]
+    },
+    {
+      "database": "EvolutionaryTrace",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GeneWiki",
+      "id": "ACVR1",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "GenomeRNAi",
+      "id": "90",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Pharos",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "DevelopmentLevel",
+          "value": "Tchem"
+        }
+      ]
+    },
+    {
+      "database": "PRO",
+      "id": "PR:Q04771",
+      "properties": [
+        {
+          "key": "Description",
+          "value": "-"
+        }
+      ]
+    },
+    {
+      "database": "Proteomes",
+      "id": "UP000005640",
+      "properties": [
+        {
+          "key": "Component",
+          "value": "Chromosome 2"
+        }
+      ]
+    },
+    {
+      "database": "RNAct",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "moleculeType",
+          "value": "protein"
+        }
+      ]
+    },
+    {
+      "database": "Bgee",
+      "id": "ENSG00000115170",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "Expressed in cartilage tissue and 209 other cell types or tissues"
+        }
+      ]
+    },
+    {
+      "database": "ExpressionAtlas",
+      "id": "Q04771",
+      "properties": [
+        {
+          "key": "ExpressionPatterns",
+          "value": "baseline and differential"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0048179",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:activin receptor complex"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "8242742"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0070724",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:BMP receptor complex"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005886",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "C:plasma membrane"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "8242742"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0048185",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:activin binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "8242742"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0016361",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:activin receptor activity, type I"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:UniProtKB-ARBA"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005524",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:ATP binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "12065756"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0098821",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:BMP receptor activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:ARUK-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "12065756"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0045296",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:cadherin binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IPI:ARUK-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000353",
+          "source": "PubMed",
+          "id": "26598555"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0017046",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:peptide hormone binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "NAS:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000303",
+          "source": "PubMed",
+          "id": "12702211"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0042803",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:protein homodimerization activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "18436533"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0004672",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:protein kinase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19736306"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0004674",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:protein serine/threonine kinase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "12065756"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:1990782",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:protein tyrosine kinase binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IPI:ARUK-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000353",
+          "source": "PubMed",
+          "id": "26598555"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0046332",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:SMAD binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "12065756"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0050431",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:transforming growth factor beta binding"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "8242742"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0005025",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:transforming growth factor beta receptor activity, type I"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0004675",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "F:transmembrane receptor protein serine/threonine kinase activity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19506109"
+        },
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19736306"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0032924",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:activin receptor signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0002526",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:acute inflammatory response"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IEA:Ensembl"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0003289",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:atrial septum primum morphogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0003181",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:atrioventricular valve morphogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "ISS:BHF-UCL"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030509",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:BMP signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "12065756"
+        },
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "18436533"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0060923",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:cardiac muscle cell fate commitment"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030154",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:cell differentiation"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0071773",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:cellular response to BMP stimulus"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "18326817"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0071363",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:cellular response to growth factor stimulus"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0009953",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:dorsal/ventral pattern formation"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0003143",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:embryonic heart tube morphogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0061445",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:endocardial cushion cell fate commitment"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0003272",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:endocardial cushion formation"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "ISS:BHF-UCL"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0003274",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:endocardial cushion fusion"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "ISS:BHF-UCL"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0007507",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:heart development"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IBA:GO_Central"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0006879",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:intracellular iron ion homeostasis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "TAS:UniProt"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000304",
+          "source": "PubMed",
+          "id": "31800957"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0003183",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:mitral valve morphogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0032926",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:negative regulation of activin receptor signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "9884026"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:2001237",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:negative regulation of extrinsic apoptotic signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "9884026"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:2000134",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:negative regulation of G1/S transition of mitotic cell cycle"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "9884026"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0009968",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:negative regulation of signal transduction"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:HGNC-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "9884026"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0001649",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:osteoblast differentiation"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProt"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "18436533"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030501",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of bone mineralization"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "18436533"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0062043",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of cardiac epithelial to mesenchymal transition"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "ISS:BHF-UCL"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030335",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of cell migration"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IGI:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000316",
+          "source": "PubMed",
+          "id": "19736306"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:2000017",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of determination of dorsal identity"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0045893",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of DNA-templated transcription"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "8242742"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:1902533",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of intracellular signal transduction"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:ARUK-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "26598555"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0045669",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of osteoblast differentiation"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "18436533"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0060391",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of SMAD protein signal transduction"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19506109"
+        },
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19736306"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0045944",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:positive regulation of transcription by RNA polymerase II"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:BHF-UCL"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "19506109"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0030278",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:regulation of ossification"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IMP:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000315",
+          "source": "PubMed",
+          "id": "16642017"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0007179",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:transforming growth factor beta receptor signaling pathway"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "IDA:UniProtKB"
+        }
+      ],
+      "evidences": [
+        {
+          "evidenceCode": "ECO:0000314",
+          "source": "PubMed",
+          "id": "8242742"
+        }
+      ]
+    },
+    {
+      "database": "GO",
+      "id": "GO:0060412",
+      "properties": [
+        {
+          "key": "GoTerm",
+          "value": "P:ventricular septum morphogenesis"
+        },
+        {
+          "key": "GoEvidenceType",
+          "value": "ISS:BHF-UCL"
+        }
+      ]
+    },
+    {
+      "database": "CDD",
+      "id": "cd14142",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "STKc_ACVR1_ALK1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "CDD",
+      "id": "cd23535",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "TFP_LU_ECD_ALK2"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "1.10.510.10:FF:000018",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Receptor protein serine/threonine kinase"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "3.30.200.20:FF:000064",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Receptor protein serine/threonine kinase"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "FunFam",
+      "id": "2.10.60.10:FF:000008",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Serine/threonine-protein kinase receptor"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "2.10.60.10",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "CD59"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "3.30.200.20",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Phosphorylase Kinase, domain 1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Gene3D",
+      "id": "1.10.510.10",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Transferase(Phosphotransferase) domain 1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR000472",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Activin_recp"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR003605",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GS_dom"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR011009",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Kinase-like_dom_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR000719",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Prot_kinase_dom"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR017441",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Protein_kinase_ATP_BS"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR001245",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Ser-Thr/Tyr_kinase_cat_dom"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR008271",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Ser/Thr_kinase_AS"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR045860",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Snake_toxin-like_sf"
+        }
+      ]
+    },
+    {
+      "database": "InterPro",
+      "id": "IPR000333",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "TGFB_receptor"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR23255:SF69",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "ACTIVIN RECEPTOR TYPE-1"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PANTHER",
+      "id": "PTHR23255",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "TRANSFORMING GROWTH FACTOR-BETA RECEPTOR TYPE I AND II"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF01064",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Activin_recp"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF07714",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PK_Tyr_Ser-Thr"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "Pfam",
+      "id": "PF08515",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "TGF_beta_GS"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PRINTS",
+      "id": "PR00653",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "ACTIVIN2R"
+        }
+      ]
+    },
+    {
+      "database": "SMART",
+      "id": "SM00467",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GS"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SMART",
+      "id": "SM00220",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "S_TKc"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF56112",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Protein kinase-like (PK-like)"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "SUPFAM",
+      "id": "SSF57302",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "Snake toxin-like"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS51256",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "GS"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS00107",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PROTEIN_KINASE_ATP"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS50011",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PROTEIN_KINASE_DOM"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "database": "PROSITE",
+      "id": "PS00108",
+      "properties": [
+        {
+          "key": "EntryName",
+          "value": "PROTEIN_KINASE_ST"
+        },
+        {
+          "key": "MatchStatus",
+          "value": "1"
+        }
+      ]
+    }
+  ],
+  "sequence": {
+    "value": "MVDGVMILPVLIMIALPSPSMEDEKPKVNPKLYMCVCEGLSCGNEDHCEGQQCFSSLSINDGFHVYQKGCFQVYEQGKMTCKTPPSPGQAVECCQGDWCNRNITAQLPTKGKSFPGTQNFHLEVGLIILSVVFAVCLLACLLGVALRKFKRRNQERLNPRDVEYGTIEGLITTNVGDSTLADLLDHSCTSGSGSGLPFLVQRTVARQITLLECVGKGRYGEVWRGSWQGENVAVKIFSSRDEKSWFRETELYNTVMLRHENILGFIASDMTSRHSSTQLWLITHYHEMGSLYDYLQLTTLDTVSCLRIVLSIASGLAHLHIEIFGTQGKPAIAHRDLKSKNILVKKNGQCCIADLGLAVMHSQSTNQLDVGNNPRVGTKRYMAPEVLDETIQVDCFDSYKRVDIWAFGLVLWEVARRMVSNGIVEDYKPPFYDVVPNDPSFEDMRKVVCVDQQRPNIPNRWFSDPTLTSLAKLMKECWYQNPSARLTALRIKKTLTKIDNSLDKLKTDC",
+    "length": 509,
+    "molWeight": 57153,
+    "crc64": "E2B0F051D19DD052",
+    "md5": "A96CC1FDE4A63EBC48B949B16E580FC2"
+  },
+  "extraAttributes": {
+    "countByCommentType": {
+      "FUNCTION": 1,
+      "CATALYTIC ACTIVITY": 2,
+      "COFACTOR": 1,
+      "SUBUNIT": 1,
+      "INTERACTION": 1,
+      "SUBCELLULAR LOCATION": 1,
+      "TISSUE SPECIFICITY": 1,
+      "DISEASE": 1,
+      "SIMILARITY": 1
+    },
+    "countByFeatureType": {
+      "Signal": 1,
+      "Chain": 1,
+      "Topological domain": 2,
+      "Transmembrane": 1,
+      "Domain": 2,
+      "Active site": 1,
+      "Binding site": 2,
+      "Modified residue": 1,
+      "Glycosylation": 1,
+      "Natural variant": 13,
+      "Mutagenesis": 3,
+      "Beta strand": 18,
+      "Turn": 3,
+      "Helix": 18
+    },
+    "uniParcId": "UPI000000163F"
+  }
+}

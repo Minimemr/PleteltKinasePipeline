@@ -5,18 +5,20 @@ import pandas as pd
 
 # Import the identification stage's output path and entry point directly.
 from step_1_platelet_kinase_pipeline_identify_and_annotate import (
-    OUTPUT_FILE as IDENTIFICATION_OUTPUT_FILE,
     main as identify_main,
 )
 # Import the mapper's reusable entry point, configuration, and output path.
 from step_2_platelet_kinase_pipeline_string_mapping import (
-    DEFAULT_OUTPUT_PATH as DEFAULT_STRING_MAPPING_OUTPUT_PATH,
     StringMappingConfig,
     run_mapping,
 )
 # Import the reusable STRING network retrieval function.
 from step_3_platelet_kinase_pipeline_string_relationship_retriever_with_variable_flavor import (
     retrieve_string_network,
+)
+# Import the reusable Step 4 merge function and its output filename.
+from step_4_platelet_kinase_pipeline_CSV_file_merge_tool import (
+    merge_network_csvs,
 )
 
 # Find the root folder by moving two levels up from this script's resolved path.
@@ -39,7 +41,10 @@ STRING_RETRIEVAL_SCRIPT = (
         "with_variable_flavor.py"
     )
 )
-
+# Identify the importable CSV-merging stage.
+CSV_MERGE_SCRIPT = (
+    PYTHON_SCRIPT_DIR / "step_4_platelet_kinase_pipeline_CSV_file_merge_tool.py"
+)
 # Match the accession header written by the identification stage.
 STRING_INPUT_COLUMN = "UniProt accession"
 # Match the identifier header written by the mapping stage.
@@ -51,24 +56,38 @@ REQUIRED_SCORE = 400
 
 
 def run_pipeline() -> None:
-    """Run identification, mapping, then retrieve confidence and typed networks."""
+    """Run identification, mapping, retrieval, then merge the two networks."""
     # Check every required stage before doing any work, avoiding a partial run
     # when one of the later scripts is absent.
     for script_path in (
         IDENTIFICATION_SCRIPT,
         STRING_MAPPING_SCRIPT,
         STRING_RETRIEVAL_SCRIPT,
+        CSV_MERGE_SCRIPT,
     ):
         # Stop immediately and name the missing file if a pipeline stage is absent.
         if not script_path.is_file():
             raise FileNotFoundError(f"Could not find pipeline stage: {script_path}")
 
-    # Announce and run the first imported stage; its main guard prevents import-time execution.
-    print("Stage 1 of 3: identify platelet proteins listed in KinaseDB.")
-    identify_main()
+    # Reuse one organized output tree so each run replaces the previous results.
+    run_output_directory = PROJECT_DIR / "Outputs" / "AutomaticPipeline"
+    identification_output_file = (
+        run_output_directory / "Identification" / "platelet_kinase_matches.csv"
+    )
+    mapping_output_file = run_output_directory / "Mapping" / "STRING_Mapping.csv"
+    network_outputs_directory = run_output_directory / "Networks"
+    confidence_output_file = (
+        network_outputs_directory / "Kinase_Network_Confidence.csv"
+    )
+    typed_output_file = network_outputs_directory / "Kinase_Network_Typed.csv"
+    merged_output_file = (
+        network_outputs_directory / "Kinase_Network_Confidence_Typed.csv"
+    )
 
-    # Reuse the output path imported from the identification module.
-    kinase_matches_file = Path(IDENTIFICATION_OUTPUT_FILE)
+    # Announce and run the first imported stage; its main guard prevents import-time execution.
+    print("Stage 1 of 4: identify platelet proteins listed in KinaseDB.")
+    kinase_matches_file = identify_main(identification_output_file)
+
     # Verify that identification produced the file required by the mapping stage.
     if not kinase_matches_file.is_file():
         raise FileNotFoundError(
@@ -77,11 +96,11 @@ def run_pipeline() -> None:
         )
 
     # Announce the second imported stage before mapping the identified proteins.
-    print("Stage 2 of 3: map the kinase accessions to STRING IDs.")
+    print("Stage 2 of 4: map the kinase accessions to STRING IDs.")
     # Instantiate the mapper's default human STRING settings.
     mapping_config = StringMappingConfig()
-    # Use the mapper's declared output path instead of duplicating its location.
-    string_output_file = Path(DEFAULT_STRING_MAPPING_OUTPUT_PATH)
+    # Save the new mapping results separately from the standalone mapper output.
+    string_output_file = mapping_output_file
     # Map the UniProt accessions from the just-created identification output.
     run_mapping(
         source=kinase_matches_file,  # Read the file produced by identification.
@@ -109,15 +128,13 @@ def run_pipeline() -> None:
     ].tolist()  # Convert the selected pandas column to the list expected by the tool.
 
     # Announce the third stage, which retrieves and saves both network flavors.
-    print("Stage 3 of 3: retrieve STRING interaction networks.")
-    # Store both network files in the project's shared Outputs directory.
-    outputs_directory = PROJECT_DIR / "Outputs"
-    # Create that directory if necessary; leave it unchanged if it already exists.
-    outputs_directory.mkdir(parents=True, exist_ok=True)
-    # Pair each requested API flavor with its distinct output filename.
-    for flavour, filename in (
-        ("confidence", "Kinase_Network_Confidence.csv"),
-        ("typed", "Kinase_Network_Typed.csv"),
+    print("Stage 3 of 4: retrieve STRING interaction networks.")
+    # Store this run's network files together under its Networks folder.
+    network_outputs_directory.mkdir(parents=True, exist_ok=True)
+    # Pair each API flavor with its separate output path for this run.
+    for flavour, output_path in (
+        ("confidence", confidence_output_file),
+        ("typed", typed_output_file),
     ):
         # Report which flavor is being requested before making its API call.
         print(f"Retrieving STRING {flavour} network.")
@@ -127,15 +144,23 @@ def run_pipeline() -> None:
             flavour=flavour,  # Let this call choose the network flavor.
             required_score=REQUIRED_SCORE,  # Keep the confidence cutoff fixed.
         )
-        # Combine the output directory and this flavor's distinct CSV filename.
-        output_path = outputs_directory / filename
         # Save every returned interaction column, without an extra pandas index.
         network.to_csv(output_path, index=False)
         # Tell the user the path where this network was saved.
         print(f"STRING {flavour} network: {output_path}")
 
+    # Match each typed edge's scores onto the corresponding confidence edge.
+    print("Stage 4 of 4: add typed scores to the confidence network.")
+    merged_path = merge_network_csvs(
+        confidence_output_file,
+        typed_output_file,
+        merged_output_file,
+    )
+    print(f"Combined edge data: {merged_path}")
+
     # Report successful completion and the location of the mapping table.
     print("Pipeline complete.")
+    print(f"Run outputs: {run_output_directory}")
     print(f"STRING mapping results: {string_output_file}")
 
 

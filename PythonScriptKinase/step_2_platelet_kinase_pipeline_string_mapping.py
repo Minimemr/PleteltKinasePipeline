@@ -29,8 +29,8 @@ import requests
 
 # __file__ is this script's path; parents[1] moves up to the project folder.
 PROJECT_DIR = Path(__file__).resolve().parents[1]
-# The default results file is kept in the project's Outputs folder.
-DEFAULT_OUTPUT_PATH = PROJECT_DIR / "Outputs" / "STRING_Mapping.csv"
+# Keep mapping results together in the project's Outputs/Mapping folder.
+DEFAULT_OUTPUT_PATH = PROJECT_DIR / "Outputs" / "Mapping" / "STRING_Mapping.csv"
 
 # These are the column names that STRING documents for the TSV mapping response.
 # The program checks for all of them before trusting the response.

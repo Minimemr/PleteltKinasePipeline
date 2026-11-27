@@ -1,0 +1,46 @@
+{
+  "description": "Evidence weights used to score unique Biological Process GO terms. These are an internal prioritization scheme, not a validated measure of biological importance.",
+  "score_ontologies": ["Biological Process"],
+  "groups": {
+    "Direct experimental": {
+      "weight": 3.0,
+      "codes": ["IDA", "IMP", "IGI", "IPI"]
+    },
+    "Other experimental": {
+      "weight": 2.5,
+      "codes": ["EXP", "HTP", "HDA", "HMP", "HGI"]
+    },
+    "Computational or curator inference": {
+      "weight": 1.5,
+      "codes": ["ISS", "ISO", "ISA", "ISM", "IGC", "IBA", "IBD", "IKR", "IRD", "IC"]
+    },
+    "Traceable author statement": {
+      "weight": 2.0,
+      "codes": ["TAS"]
+    },
+    "Expression pattern": {
+      "weight": 2.0,
+      "codes": ["IEP"]
+    },
+    "Electronic annotation": {
+      "weight": 1.0,
+      "codes": ["IEA"]
+    },
+    "Non-traceable author statement": {
+      "weight": 1.0,
+      "codes": ["NAS"]
+    },
+    "Review by curator": {
+      "weight": 1.0,
+      "codes": ["RCA"]
+    },
+    "No data": {
+      "weight": 0.0,
+      "codes": ["ND", "NR"]
+    }
+  },
+  "unmapped": {
+    "weight": 0.0,
+    "group": "Unmapped evidence code - review"
+  }
+}

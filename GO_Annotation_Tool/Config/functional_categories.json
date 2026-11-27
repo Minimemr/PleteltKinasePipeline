@@ -1,0 +1,289 @@
+{
+  "description": "Curated rules for retaining GO terms relevant to the requested platelet pathways. Exact GO IDs are the preferred match; term patterns cover related wording and ontology terms not listed individually.",
+  "categories": {
+    "Receptor signalling": {
+      "description": "GPVI/collagen, PAR or other receptor-proximal signalling, including integrin activation.",
+      "go_ids": [
+        "GO:0002029",
+        "GO:0007186",
+        "GO:0007188",
+        "GO:0007189",
+        "GO:0007193",
+        "GO:0007200",
+        "GO:0008277",
+        "GO:0030845",
+        "GO:0033625",
+        "GO:0038065"
+      ],
+      "support_only_go_ids": [
+        "GO:0007166",
+        "GO:0007169",
+        "GO:0007173",
+        "GO:0038095",
+        "GO:0048010",
+        "GO:0048013",
+        "GO:0050852"
+      ],
+      "term_patterns": [
+        "GPVI",
+        "PAR[ -]?[1-4]",
+        "protease-activated receptor",
+        "thrombin receptor",
+        "collagen-activated signaling pathway",
+        "G protein-coupled receptor signaling pathway"
+      ]
+    },
+    "Calcium & phosphoinositide signalling": {
+      "description": "Calcium transport/signalling and PLC, phosphoinositide, PIP and PI3K-related GO terms.",
+      "go_ids": [
+        "GO:0004430",
+        "GO:0004676",
+        "GO:0004683",
+        "GO:0006816",
+        "GO:0006661",
+        "GO:0009931",
+        "GO:0016303",
+        "GO:0019722",
+        "GO:0035005",
+        "GO:0035091",
+        "GO:0036092",
+        "GO:0046854",
+        "GO:0046934",
+        "GO:0043491",
+        "GO:0043548",
+        "GO:0048015",
+        "GO:0051592",
+        "GO:0050850",
+        "GO:0051897",
+        "GO:0051924",
+        "GO:0051928",
+        "GO:0052742",
+        "GO:0060314",
+        "GO:0070273",
+        "GO:0071277",
+        "GO:0141212",
+        "GO:1902514"
+      ],
+      "support_only_go_ids": [
+        "GO:0004683",
+        "GO:0009931",
+        "GO:0035091",
+        "GO:0043548",
+        "GO:0051592",
+        "GO:0060314",
+        "GO:0070273",
+        "GO:0071277",
+        "GO:1902514",
+        "GO:0007204",
+        "GO:0051279"
+      ],
+      "term_patterns": [
+        "calcium-mediated signaling",
+        "calcium ion transport",
+        "phosphatidylinositol.*(biosynthetic process|kinase activity)",
+        "phosphatidylinositol-mediated signaling",
+        "phosphoinositide",
+        "phospholipase C.*activity",
+        "phospholipase C-activating G protein-coupled receptor signaling pathway",
+        "phospholipase C/protein kinase C signal transduction",
+        "phosphatidylinositol 3-kinase/protein kinase B signal transduction",
+        "inositol trisphosphate",
+        "\\bPIP[23]\\b"
+      ]
+    },
+    "Granule secretion": {
+      "description": "Platelet granule release and platelet-specific secretion.",
+      "go_ids": [
+        "GO:0002554",
+        "GO:0002576",
+        "GO:0006887",
+        "GO:0030141",
+        "GO:0034774",
+        "GO:0035579",
+        "GO:1904813"
+      ],
+      "support_only_go_ids": [
+        "GO:0006887",
+        "GO:0030141",
+        "GO:0034774",
+        "GO:0035579",
+        "GO:1904813",
+        "GO:0060627"
+      ],
+      "term_patterns": [
+        "platelet degranulation",
+        "secretion by platelet",
+        "platelet granule secretion"
+      ]
+    },
+    "Cytoskeleton & shape change": {
+      "description": "Actin remodelling, actin cytoskeleton organization and adhesion-dependent cell spreading.",
+      "go_ids": [
+        "GO:0030036",
+        "GO:0030041",
+        "GO:0030837",
+        "GO:0030838",
+        "GO:0030866",
+        "GO:0032956",
+        "GO:0034446",
+        "GO:0007010",
+        "GO:0008360",
+        "GO:0003779",
+        "GO:0015629",
+        "GO:0005856",
+        "GO:0042805",
+        "GO:0051015",
+        "GO:0051493",
+        "GO:1900024",
+        "GO:1900026"
+      ],
+      "support_only_go_ids": [
+        "GO:0003779",
+        "GO:0005856",
+        "GO:0015629",
+        "GO:0042805",
+        "GO:0051015",
+        "GO:0070507",
+        "GO:0000226"
+      ],
+      "term_patterns": [
+        "actin cytoskeleton organization",
+        "actin filament polymerization",
+        "substrate adhesion-dependent cell spreading",
+        "platelet morphology",
+        "platelet shape"
+      ]
+    },
+    "Aggregation & adhesion": {
+      "description": "Platelet aggregation and integrin-mediated adhesion or activation.",
+      "go_ids": [
+        "GO:0033625",
+        "GO:0033628",
+        "GO:0033629",
+        "GO:0033630",
+        "GO:0033633",
+        "GO:0033634",
+        "GO:0070527",
+        "GO:0007155",
+        "GO:0030155",
+        "GO:0005925",
+        "GO:0048041",
+        "GO:0051893",
+        "GO:0051894",
+        "GO:0120183",
+        "GO:0090330",
+        "GO:0090331",
+        "GO:1901731"
+      ],
+      "support_only_go_ids": [
+        "GO:0007155",
+        "GO:0030155",
+        "GO:0005925",
+        "GO:0048041",
+        "GO:0051893",
+        "GO:0051894",
+        "GO:0120183",
+        "GO:0007229"
+      ],
+      "term_patterns": [
+        "platelet aggregation",
+        "platelet adhesion",
+        "integrin activation",
+        "cell adhesion mediated by integrin"
+      ]
+    },
+    "Metabolism & mitochondrial function": {
+      "description": "Mitochondrial location, maintenance and activity, plus specific energy-generating processes.",
+      "go_ids": [
+        "GO:0000422",
+        "GO:0005739",
+        "GO:0005741",
+        "GO:0005743",
+        "GO:0005758",
+        "GO:0005759",
+        "GO:0007005",
+        "GO:0010821",
+        "GO:0030061",
+        "GO:0031966",
+        "GO:0032473",
+        "GO:0035694",
+        "GO:0051646",
+        "GO:0051882",
+        "GO:0051902",
+        "GO:0070585",
+        "GO:0072656",
+        "GO:0090201",
+        "GO:0160204",
+        "GO:1901030",
+        "GO:1903109",
+        "GO:1903749"
+      ],
+      "support_only_go_ids": [
+        "GO:0051646",
+        "GO:0070585",
+        "GO:0072656",
+        "GO:1903749"
+      ],
+      "term_patterns": [
+        "mitochondri",
+        "oxidative phosphorylation",
+        "ATP synthesis",
+        "glycolysis",
+        "energy production"
+      ]
+    },
+    "Negative regulation & homeostasis": {
+      "description": "Inhibitory signalling and negative regulation of platelet activation, aggregation or integrin activity.",
+      "go_ids": [
+        "GO:0002774",
+        "GO:0090331"
+      ],
+      "term_patterns": [
+        "inhibitory signaling pathway",
+        "negative regulation of platelet",
+        "negative regulation of integrin activation",
+        "platelet homeostasis",
+        "platelet quiescence"
+      ]
+    },
+    "Downstream kinase signalling": {
+      "description": "MAPK/ERK, stress-activated/p38 MAPK and PKC cascades. These broad GO annotations are retained as supporting context and are not scored until platelet-specific evidence is curated.",
+      "support_only_go_ids": [
+        "GO:0000165",
+        "GO:0043410",
+        "GO:0043408",
+        "GO:0051403",
+        "GO:0038066",
+        "GO:0070528",
+        "GO:0032872",
+        "GO:0032874",
+        "GO:0043409",
+        "GO:0043405",
+        "GO:0043507",
+        "GO:0043407",
+        "GO:1900745"
+      ],
+      "term_patterns": []
+    },
+    "Other / unclear": {
+      "description": "Explicit platelet or hemostasis terms that are relevant but too broad to assign confidently to another pathway.",
+      "go_ids": [
+        "GO:0010543",
+        "GO:0030168",
+        "GO:0007596",
+        "GO:0007599"
+      ],
+      "term_patterns": [
+        "^platelet activation$",
+        "^regulation of platelet activation$",
+        "^hemostasis$",
+        "^blood coagulation$"
+      ]
+    }
+  },
+  "platelet_term_patterns": [
+    "platelet(?!-derived growth factor)",
+    "thrombocyte",
+    "hemostasis"
+  ]
+}
